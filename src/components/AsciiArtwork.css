@@ -1,0 +1,65 @@
+
+.ascii-artwork {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 5px;
+  margin-right: -120px;
+}
+
+.artwork-label {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: var(--muted, #858078);
+  margin-right: -120px;
+}
+
+.artwork-canvas {
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  display: block;
+  image-rendering: auto;
+  margin-right: -120px;
+}
+
+.artwork-tagline {
+  margin: 12px 0 0;
+  font-family: 'Segoe Print', 'Comic Sans MS', cursive;
+  font-size: clamp(17px, 2vw, 22px);
+  font-style: italic;
+  text-align: center;
+  color: var(--ink, #252338);
+  margin-right: -120px;
+}
+
+.artwork-tagline span {
+  color: var(--clay, #bd603d);
+}
+
+.artwork-caption {
+  font-family: monospace;
+  font-size: 11px;
+  color: var(--muted, #858078);
+  text-align: center;
+  margin-top: 8px;
+  margin-right: -120px;
+}
+
+@media (max-width: 650px) {
+  .artwork-label {
+    font-size: 8px;
+  }
+
+  .artwork-caption {
+    font-size: 10px;
+  }
+}

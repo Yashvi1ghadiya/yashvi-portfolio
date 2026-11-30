@@ -1,0 +1,379 @@
+
+.tv-scene {
+  width: 100%;
+  /* margin-left: 50%; */
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  padding: 22px 10px;
+  color: #252638;
+  margin-top: 100PX;
+}
+
+.tv-content {
+  width: 100%;
+  max-width: 570px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.tv-topline{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: #77716b;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-top: -50PX;
+}
+/* .tv-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: #77716b;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-top: -20PX;
+} */
+
+.tv-stage {
+  position: relative;
+  width: 100%;
+  margin: 38px auto 10px;
+}
+
+/* .tv-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 570px;
+  margin: auto;
+} */
+
+/* TV frame */
+
+/* .tv-frame {
+  display: block;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+} */
+
+/* Screen content */
+
+/* .tv-screen {
+  position: absolute;
+  z-index: 1;
+  left: 8.2%;
+  top: 10.5%;
+  width: 64.5%;
+  height: 76%;
+  overflow: hidden;
+  border-radius: 8% 8% 6% 6%;
+  background: #171717;
+  transition: opacity .25s ease;
+} */
+
+/* .channel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  animation: channel-appear .7s ease;
+} */
+
+.screen-changing {
+  opacity: .2;
+}
+
+.screen-overlay {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-family: 'Courier New', monospace;
+  font-size: clamp(7px, 1vw, 11px);
+  text-shadow: 0 1px 4px #000;
+}
+
+.on-air {
+  color: #ff7770;
+}
+
+.screen-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20px 8px 8px;
+  background: linear-gradient(transparent, rgba(0,0,0,.75));
+  color: white;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  font-size: clamp(9px, 1.4vw, 14px);
+  letter-spacing: 2px;
+}
+
+/* Handwritten annotations */
+
+.tv-note {
+  position: absolute;
+  z-index: 3;
+  color: #514879;
+  font-family: 'Kalam', cursive;
+  font-size: clamp(14px, 1.6vw, 19px);
+  line-height: 1.15;
+}
+
+.tv-note-left {
+  top: 10PX;
+  left: 0;
+  transform: rotate(-19deg);
+}
+
+.tv-note-right {
+  top: -15PX;
+  right: -120px;
+  margin-top: -30px;
+  transform: rotate(4deg);
+}
+
+.tv-arrows {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Channel buttons */
+
+.tv-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 14px;
+  margin-right: -250px;
+}
+
+.tv-control-button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #394777;
+  border-radius: 50%;
+  background: transparent;
+  color: #394777;
+  font-size: 19px;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.tv-control-button:hover {
+  background: #394777;
+  color: #fff;
+}
+
+.tv-channel-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  color: #77716b;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.tv-channel-info strong {
+  color: #394777;
+  font-size: 13px;
+}
+
+/* Tagline and footer */
+
+.tv-tagline {
+  width: 100%;
+  margin-top: 15px;
+  text-align: center;
+  color: #514879;
+  font-family: 'Kalam', cursive;
+  font-size: clamp(22px, 2.4vw, 29px);
+  line-height: 1.35;
+  margin-left: 140PX;
+}
+
+.tv-tagline span {
+  color: #c36a48;
+}
+
+.tv-caption {
+  width: 100%;
+  margin: 7px 0 24px;
+  color: #77716b;
+  font-family: 'Kalam', cursive;
+  font-size: 15px;
+  text-align: center;
+  margin-left: 140PX;
+}
+
+.tv-footer {
+  margin-top: 5px;
+}
+
+/* Animations */
+
+@keyframes channel-appear {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 650px) {
+  .tv-scene {
+    padding: 15px 5px;
+  }
+
+  .tv-topline,
+  .tv-footer {
+    font-size: 8px;
+    letter-spacing: .7px;
+  }
+
+  .tv-note {
+    font-size: 12px;
+  }
+
+  .tv-stage {
+    margin-top: 35px;
+  }
+
+  .tv-controls {
+    gap: 12px;
+  }
+
+  .tv-caption {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .channel-image {
+    animation: none;
+  }
+}
+
+
+/* .tv-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 570px;
+  margin: 0 auto;
+  aspect-ratio: 600 / 400;
+}
+
+.tv-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  margin-left: 100px;
+}
+
+.tv-screen {
+  position: absolute;
+  z-index: 1;
+
+  Adjust these to match your TV's actual screen opening
+  left: 8%;
+  top: 10%;
+  width: 65%;
+  height: 76%;
+
+  overflow: hidden;
+  border-radius: 8%;
+  background: #171717;
+} */
+
+.channel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+
+
+
+
+
+.tv-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 570px;
+  aspect-ratio: 614 / 405;
+  /* margin: 0 auto; */
+  /* margin-right: 200px; */
+}
+
+.tv-frame {
+  position: absolute;
+  margin-left: 30%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  margin-right: -100px;
+  z-index: 1;
+}
+
+.tv-screen {
+  position: absolute;
+  z-index: 2;
+
+  left: 40%;
+  top: 11%;
+  width: 63%;
+  height: 69%;
+
+  overflow: hidden;
+  border-radius: 7%;
+  background: #111;
+}
+
+.channel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.screen-changing {
+  opacity: 0.2;
+  transition: opacity 0.25s ease;
+}
