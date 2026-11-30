@@ -2,15 +2,15 @@ import { useEffect, useState } from 'react';
 
 export default function Navbar({ route }) {
   const [open, setOpen] = useState(false);
-  const [theme, setTheme] = useState(() => {
-    const saved = window.localStorage.getItem('theme');
-    return saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  });
+  // const [theme, setTheme] = useState(() => {
+  //   const saved = window.localStorage.getItem('theme');
+  //   return saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  // });
 
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    window.localStorage.setItem('theme', theme);
-  }, [theme]);
+  // useEffect(() => {
+  //   document.documentElement.dataset.theme = theme;
+  //   window.localStorage.setItem('theme', theme);
+  // }, [theme]);
 
   useEffect(() => setOpen(false), [route]);
 
