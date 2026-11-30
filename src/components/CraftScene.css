@@ -160,6 +160,7 @@
 @media (max-width: 650px) {
   .craft-scene {
     padding: 15px 5px;
+    margin-left: -130px;
   }
 
   .craft-note {

@@ -251,7 +251,9 @@
 
 @media (max-width: 650px) {
   .tv-scene {
-    padding: 15px 5px;
+    /* padding: 15px 5px; */
+    margin-left: -100px;
+    margin-top: 10px;
   }
 
   .tv-topline,
@@ -264,6 +266,11 @@
     font-size: 12px;
   }
 
+  .tv-note-left {
+    top: 36PX;
+    left: 40px;
+    transform: rotate(-35deg);
+  }
   .tv-stage {
     margin-top: 35px;
   }
@@ -271,9 +278,12 @@
   .tv-controls {
     gap: 12px;
   }
-
+  .tv-tagline{
+    margin-left: 100px;
+  }
   .tv-caption {
     font-size: 13px;
+    margin-left: 100px;
   }
 }
 

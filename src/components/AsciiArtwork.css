@@ -55,11 +55,18 @@
 }
 
 @media (max-width: 650px) {
+  .ascii-artwork{
+    margin-left: -300px;
+  }
   .artwork-label {
     font-size: 8px;
+    margin-left: 100px;
   }
-
+  .artwork-tagline{
+    margin-left: 100px;
+  }
   .artwork-caption {
     font-size: 10px;
+    margin-left: 100px;
   }
 }

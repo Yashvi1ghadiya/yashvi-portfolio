@@ -127,6 +127,7 @@ export default function TVScene() {
             <path
               d="M477 195 L475 210 L490 205"
               stroke="#514879"
+              // stroke="#350ceb"
               strokeWidth="2"
               strokeLinecap="round"
             />
