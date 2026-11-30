@@ -22,9 +22,9 @@ export default function Navbar({ route }) {
         <a href="#/" className={route === '/' ? 'active' : ''} onClick={() => setOpen(false)}>about</a>
         <a href="#/projects" className={route === '/projects' ? 'active' : ''} onClick={() => setOpen(false)}>projects</a>
       </nav>
-      <button className="theme-toggle" aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
+      {/* <button className="theme-toggle" aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
         {theme === 'dark' ? '☼' : '◐'}
-      </button>
+      </button> */}
     </header>
   );
 }
